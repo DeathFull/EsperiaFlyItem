@@ -43,41 +43,4 @@ public class TimeFormatter {
 
     return !result.isEmpty() ? result.toString() : "0 seconde";
   }
-
-  /**
-   * Formate une durée en secondes de manière compacte.
-   * Exemples:
-   * - 30 secondes -> "30s"
-   * - 90 secondes -> "1m 30s"
-   * - 3665 secondes -> "1h 1m 5s"
-   *
-   * @param seconds la durée en secondes
-   * @return une chaîne de caractères formatée de manière compacte
-   */
-  public static String formatDurationCompact(int seconds) {
-    if (seconds < 0) {
-      return "0s";
-    }
-
-    int hours = seconds / 3600;
-    int minutes = (seconds % 3600) / 60;
-    int secs = seconds % 60;
-
-    StringBuilder result = new StringBuilder();
-
-    if (hours > 0) {
-      result.append(hours).append("h ");
-    }
-
-    if (minutes > 0) {
-      result.append(minutes).append("m ");
-    }
-
-    if (secs > 0 || result.isEmpty()) {
-      result.append(secs).append("s");
-    }
-
-    return result.toString().trim();
-  }
 }
-

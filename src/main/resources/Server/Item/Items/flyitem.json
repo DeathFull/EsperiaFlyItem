@@ -1,24 +1,36 @@
 {
+  "Parent": "Potion_Template",
   "TranslationProperties": {
-    "Name": "FlyItem",
-    "Description": "Same potion, custom behaviour"
+    "Name": "Potion de Fly (10 minutes)",
+    "Description": "Une potion qui vous permet de voler pendant 10 minutes."
   },
   "Id": "FlyItem",
   "Icon": "Icons/ItemsGenerated/Potion_Mana.png",
-  "Model": "Items/Consumables/Potions/Potion.blockymodel",
-  "Texture": "Items/Consumables/Potions/Potion_Textures/Blue.png",
   "Quality": "Common",
-  "MaxStack": 1,
+  "MaxStack": 6,
   "Categories": [
     "Items.Potions"
   ],
+  "BlockType": {
+    "CustomModel": "Items/Consumables/Potions/Potion.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Consumables/Potions/Potion_Textures/Blue.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#7efff1",
+    "Light": {
+      "Color": "#133"
+    }
+  },
   "Interactions": {
     "Secondary": {
       "Interactions": [
         {
           "Type": "Charging",
           "Next": {
-            "1.0": {
+            "0.6": {
               "Type": "fly_item_interaction"
             }
           }

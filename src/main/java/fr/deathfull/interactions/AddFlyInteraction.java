@@ -63,16 +63,13 @@ public class AddFlyInteraction extends SimpleInstantInteraction {
       return;
     }
 
-    var metadata = itemStack.getMetadata();
-    if (metadata == null || !metadata.containsKey("flyTime")) {
-      interactionContext.getState().state = InteractionState.Failed;
-      LOGGER.atInfo().log("Metadata is null or does not contain flyTime");
-      return;
+    if (itemStack.getQuantity() > 1) {
+      player.getInventory().getHotbar().removeItemStackFromSlot(interactionContext.getHeldItemSlot(), 1);
+    } else {
+      player.getInventory().getHotbar().removeItemStackFromSlot(interactionContext.getHeldItemSlot());
     }
 
-    player.getInventory().getHotbar().removeItemStack(itemStack);
-
-    int value = metadata.getInt32("flyTime").getValue();
+    int value = 600;
     String formattedTime = TimeFormatter.formatDuration(value);
     CommandManager.get()
             .handleCommand(ConsoleSender.INSTANCE, "isdev flytime add " + player.getDisplayName() + " " + value);
