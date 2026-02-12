@@ -1,0 +1,18 @@
+{
+  "Group": "DeathFull",
+  "Name": "EsperiaFlyItem",
+  "Version": "1.0.0",
+  "Description": "Description of your plugin",
+  "Authors": [
+    {
+      "Name": "DeathFull",
+      "Email": "contact@deathfull.fr",
+      "Url": "https://www.deathfull.fr"
+    }
+  ],
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "Dependencies": {},
+  "ServerVersion": "*",
+  "Main": "fr.deathfull.EsperiaFlyItem"
+}

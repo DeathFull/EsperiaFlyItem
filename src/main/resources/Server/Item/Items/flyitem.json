@@ -1,0 +1,29 @@
+{
+  "TranslationProperties": {
+    "Name": "FlyItem",
+    "Description": "Same potion, custom behaviour"
+  },
+  "Id": "FlyItem",
+  "Icon": "Icons/ItemsGenerated/Potion_Mana.png",
+  "Model": "Items/Consumables/Potions/Potion.blockymodel",
+  "Texture": "Items/Consumables/Potions/Potion_Textures/Blue.png",
+  "Quality": "Common",
+  "MaxStack": 1,
+  "Categories": [
+    "Items.Potions"
+  ],
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Charging",
+          "Next": {
+            "1.0": {
+              "Type": "fly_item_interaction"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
