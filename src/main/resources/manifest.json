@@ -13,6 +13,6 @@
   "DisabledByDefault": false,
   "IncludesAssetPack": true,
   "Dependencies": {},
-  "ServerVersion": "*",
+  "ServerVersion": "2026.02.17-255364b8e",
   "Main": "fr.deathfull.EsperiaFlyItem"
 }
